@@ -1,0 +1,12 @@
+{
+  "name": "astro-capo-client-router-fixture",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "^7.0.6",
+    "astro-capo": "file:../.."
+  }
+}
